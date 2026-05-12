@@ -1,0 +1,14 @@
+/vendor/
+/.idea/
+/.vscode/
+/composer.lock
+.phpunit.result.cache
+.phpunit.cache/
+/workbench/
+/testbench.yaml
+.env
+.env.backup
+/node_modules/
+npm-debug.log
+yarn-error.log
+auth.json
